@@ -1,6 +1,10 @@
 1. https://youtu.be/NHJtCuNP9jo?si=5TMejSd2PVk_2cBe
 2.https://youtu.be/Y2vMxdX4Pfw?si=f8RIBfEMsNGxF6VW
 3.https://youtu.be/wULncdSh8hk?si=aVOL1gly6pJ8AZIY
-The videos likely show how the rack and pinion mechanism moves the massager smoothly, which is the main part of the tool’s design. They also highlight the use of an IR sensor, which helps the tool sense obstacles or specific conditions and stop when needed for safety.
 
-Your explanation adds to this by emphasizing how these parts—rack and pinion, IR sensor, and the overall assembly—work together to make the tool effective, safe, and easy to use. Both the videos and your description focus on how the technology comes together to create a smart and functional head massager.
+
+The head massage tool is designed with a rack and pinion mechanism, which plays a crucial role in its operation. This mechanism converts rotational motion into linear motion, allowing the massager to move smoothly and effectively across the user’s head. By using this precise mechanical system, the tool ensures a comfortable and consistent massage experience.
+
+A key feature of this device is the inclusion of an infrared (IR) sensor. This sensor detects obstacles or specific conditions in its path. When an obstacle is sensed, the tool automatically stops, ensuring user safety and preventing any potential malfunctions. This makes the massager not only effective but also a smart and user-friendly device.
+
+The combination of the rack and pinion mechanism, IR sensor, and overall assembly creates a highly functional product. The mechanical components work together with modern sensor technology to deliver a relaxing and safe massage experience. This design highlights a blend of engineering precision and innovation, making the head massager a well-optimized tool for personal care.
